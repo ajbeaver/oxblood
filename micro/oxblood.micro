@@ -1,0 +1,60 @@
+# Oxblood - Micro editor colorscheme
+
+# Base
+color-link default "#D2D2D2,#151515"
+color-link comment "italic #858585"
+color-link comment.bright "#A1A1A1"
+
+# Syntax
+color-link statement "#C77B87"
+color-link identifier "#D2D2D2"
+color-link identifier.class "#B9A9C4"
+color-link identifier.var "#D2D2D2"
+color-link identifier.macro "#C77B87"
+
+color-link constant "#C3A678"
+color-link constant.string "#9DAE91"
+color-link constant.number "#C3A678"
+color-link constant.bool "#C3A678"
+color-link constant.specialChar "#C77B87"
+
+color-link type "#91A9AE"
+color-link type.keyword "#C77B87"
+color-link preproc "#B9A9C4"
+color-link special "#B9A9C4"
+
+color-link symbol "#A1A1A1"
+color-link symbol.operator "#A1A1A1"
+color-link symbol.brackets "#A1A1A1"
+color-link symbol.tag "#C77B87"
+
+# Interface
+color-link selection "#FFFFFF,#803B46"
+color-link cursor-line "#242424"
+color-link line-number "#737373,#151515"
+color-link current-line-number "bold #C77B87,#242424"
+color-link statusline "#D2D2D2,#363336"
+color-link statusline.inactive "#858585,#242424"
+color-link tabbar "#A1A1A1,#242424"
+color-link tabbar.active "#C77B87,#363336"
+color-link divider "#363336"
+color-link scrollbar "#803B46"
+color-link indent-char "#363336"
+color-link color-column "#242424"
+
+# Search and diagnostics
+color-link hlsearch "#FFFFFF,#803B46"
+color-link match-brace "bold #FFFFFF,#803B46"
+color-link error "#E28B8B"
+color-link error-message "#E28B8B"
+color-link todo "bold #C3A678"
+color-link gutter-error "#E28B8B"
+color-link gutter-warning "#C3A678"
+color-link gutter-info "#91A9AE"
+
+# Git
+color-link diff-added "#9DAE91"
+color-link diff-modified "#C3A678"
+color-link diff-deleted "#C77B87"
+color-link trailingws "#803B46"
+color-link tab-error "#803B46"
