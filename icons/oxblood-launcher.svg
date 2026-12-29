@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="64" height="64" viewBox="0 0 64 64">
+  <title>Oxblood Eclipse Launcher</title>
+  <circle cx="34" cy="34" r="25" fill="#803B46"/>
+  <circle cx="29" cy="29" r="24"
+          fill="#242424"
+          stroke="#A1A1A1"
+          stroke-width="1.8"/>
+</svg>

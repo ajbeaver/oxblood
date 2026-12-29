@@ -1,0 +1,13 @@
+[Icon Theme]
+Name=Oxblood
+Comment=Minimal monochrome icon theme
+Inherits=breeze-dark,Papirus-Dark,breeze-dark,hicolor
+Example=utilities-terminal
+Directories=scalable/apps
+
+[scalable/apps]
+Size=48
+Context=Applications
+Type=Scalable
+MinSize=8
+MaxSize=512
