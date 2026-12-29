@@ -1,0 +1,9 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Id": "org.oxblood.splash",
+        "Name": "Oxblood",
+        "Description": "Minimal eclipse startup screen",
+        "Version": "1.0"
+    }
+}
